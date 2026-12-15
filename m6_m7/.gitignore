@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+data/
+runs/
+cache/
+*.npy
+*.npz
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.csv
+*.log
